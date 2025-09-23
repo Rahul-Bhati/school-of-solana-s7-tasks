@@ -1,0 +1,3 @@
+[submodule "anchor_project/vault_dapp"]
+	path = anchor_project/vault_dapp
+	url = git@github.com:Rahul-Bhati/vault-program.git
